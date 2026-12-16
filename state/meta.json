@@ -1,15 +1,15 @@
 {
  "first_run": false,
- "generated_at": "2026-12-15T17:01:59Z",
+ "generated_at": "2026-12-16T06:57:19Z",
  "last_run": {
   "backfill": 0,
-  "dupes": 1828,
-  "failed": 2,
+  "dupes": 2612,
+  "failed": 0,
   "feeds": 64,
-  "items_in_feeds": 2049,
-  "new": 221,
-  "not_modified": 7,
-  "ok": 55,
+  "items_in_feeds": 3063,
+  "new": 451,
+  "not_modified": 4,
+  "ok": 60,
   "skipped": 0
  },
  "schema": "current-events-intake-v1",
