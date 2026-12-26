@@ -1,13 +1,13 @@
 {
  "first_run": false,
- "generated_at": "2026-12-25T22:10:33Z",
+ "generated_at": "2026-12-26T02:37:42Z",
  "last_run": {
   "backfill": 0,
-  "dupes": 1100,
+  "dupes": 1072,
   "failed": 0,
   "feeds": 64,
-  "items_in_feeds": 1122,
-  "new": 22,
+  "items_in_feeds": 1110,
+  "new": 38,
   "not_modified": 19,
   "ok": 45,
   "skipped": 0
